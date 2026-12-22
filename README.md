@@ -9,6 +9,7 @@ Current files and dated releases (each frozen at a permanent URL): https://basem
 ## What is in here
 
 - `metro-detroit-basement-risk-index.csv`, 116 communities, ranked, with the Basement Risk Index score, the share of homes built before 1960, median home value, the scoring basis, and a link to each community's full report.
+- `metro-detroit-basement-risk-index.geojson`, the same 116 communities as map features, each with its U.S. Census TIGER/Line boundary (cities and villages as whole places, townships as county subdivisions, the basis each score is computed on) and the CSV's columns as properties, in EPSG:4326.
 - `detroit-flood-equity-by-zip.csv`, a companion dataset for the City of Detroit: documented water-in-basement rate per 1,000 homes alongside median household income and demographics, by ZIP (28 ZIPs with a sufficient sample). Full writeup at https://basementriskcheck.com/detroit-flood-equity.
 - `metro-detroit-bri-2026-refresh.csv`, old vs new score, rank and risk band for all 116 communities after the July 2026 rescore onto ACS 2020-2024 data.
 - `DATA-DICTIONARY.md` and `detroit-flood-equity-DATA-DICTIONARY.md`, every column defined, plus method, sources, and limitations for each dataset.
@@ -16,7 +17,7 @@ Current files and dated releases (each frozen at a permanent URL): https://basem
 
 ## The headline finding
 
-In metro Detroit, the communities most at risk for basement flooding are the oldest, not the wealthiest. Grosse Pointe and Novi have nearly identical median home values, but Basement Risk Index scores of 94 and 5, because what drives basement water here is housing age and aging sewer infrastructure, not income. Detroit's older neighborhoods carry real, documented risk: more than 13,900 water-in-basement reports in the City of Detroit's 311 record as of September 2026, and the June 2021 storms brought a federal disaster declaration.
+In metro Detroit, the communities most at risk for basement flooding are the oldest, not the wealthiest. Grosse Pointe and Novi have nearly identical median home values, but Basement Risk Index scores of 94 and 5, because what drives basement water here is housing age and aging sewer infrastructure, not income. Detroit's older neighborhoods carry real, documented risk: more than 14,100 water-in-basement reports in the City of Detroit's 311 record as of September 2026, and the June 2021 storms brought a federal disaster declaration.
 
 ## Method, in brief
 

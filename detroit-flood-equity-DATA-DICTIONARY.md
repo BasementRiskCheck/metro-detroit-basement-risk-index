@@ -17,8 +17,8 @@ It places the City of Detroit's documented basement-flooding record next to neig
 
 ## Sources
 
-- City of Detroit, Improve Detroit / 311 service requests: water-in-basement records. This file's rates were computed from the June 2026 snapshot of the record. The live record passed 13,900 reports by September 2026. This file reports a normalized rate per 1,000 homes, not raw counts.
-- U.S. Census American Community Survey (ACS) 2018-2022 5-year estimates: median household income and race by ZIP.
+- City of Detroit, Improve Detroit / 311 service requests: water-in-basement records. This file's rates were computed from the **September 28, 2026** snapshot of the record (14,188 reports citywide, 13,826 of them inside these 28 ZIPs). The rates are regenerated from each new pull by `build/gen_equity_zip.py`, so they do not lag the count. This file reports a normalized rate per 1,000 homes, not raw counts.
+- U.S. Census American Community Survey (ACS) 2018-2022 5-year estimates: occupied housing units (the denominator), median household income, and race by ZIP. This vintage is held deliberately: the analysis was published on this demographic join, so moving it to a newer ACS release is a republication, not a refresh.
 
 ## Scope and limitations
 

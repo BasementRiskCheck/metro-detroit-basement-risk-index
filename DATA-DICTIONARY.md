@@ -1,5 +1,7 @@
 # Data dictionary, Metro Detroit Basement Risk Index
 
+Files: `metro-detroit-basement-risk-index.csv`, the same rows as JSON, and `metro-detroit-basement-risk-index.geojson`, the same rows carrying each community's U.S. Census TIGER/Line boundary in EPSG:4326 (cities and villages as whole places, townships as county subdivisions, which is the basis each score is computed on). The GeoJSON adds two columns, `geoid` and `boundary_basis`.
+
 File: `metro-detroit-basement-risk-index.csv`
 Rows: 116 communities across Wayne, Oakland, and Macomb counties, Michigan.
 One row per community, sorted by Basement Risk Index from highest risk to lowest.
@@ -17,7 +19,7 @@ One row per community, sorted by Basement Risk Index from highest risk to lowest
 
 ## How the Basement Risk Index is built
 
-The index is an honest hybrid. The two largest inputs are U.S. Census measures of housing age: the share of homes built before 1960 (about 60 percent of the weight) and the median year built (about 40 percent). Detroit's score also reflects its real flood record from the City of Detroit's Improve Detroit / 311 system (the live record passed 13,900 water-in-basement reports by September 2026). Scores are rescaled 0 to 100 across the metro.
+The index is an honest hybrid. The two largest inputs are U.S. Census measures of housing age: the share of homes built before 1960 (about 60 percent of the weight) and the median year built (about 40 percent). Detroit's score also reflects its real flood record from the City of Detroit's Improve Detroit / 311 system (the live record passed 14,100 water-in-basement reports by September 2026). Scores are rescaled 0 to 100 across the metro.
 
 Suburban scores are modeled from housing data and are labeled as modeled. They are not claims of observed flooding. Detroit's score is the one that blends modeled housing data with observed 311 flood records.
 
